@@ -1,0 +1,13 @@
+Clean-clone verification transcript (local clone of the pack repository)
+
+$ git clone <pack29> /tmp/pack29-clean-clone
+$ cd /tmp/pack29-clean-clone && git rev-parse HEAD
+fef6e1360dfc5831e253951ac726c2d648208b68
+$ python3 evidence/2026-12-26-vaultclawback/harness/model.py > /tmp/pack29-clone.json 2> /tmp/pack29-clone.log; echo "harness exit:$?"
+harness exit:0
+$ cat /tmp/pack29-clone.log
+HARNESS PASS: 50/50 cases passed
+digest: 3b389699a36f9bc53e66435e6ab96082dbfc18ff56a86fd37cf6862ccd99020d
+$ cmp /tmp/pack29-clone.json evidence/2026-12-26-vaultclawback/logs/harness.json && echo JSON_BYTE_IDENTICAL
+JSON_BYTE_IDENTICAL
+CLEAN CLONE PASS
