@@ -1,0 +1,4 @@
+# CI evidence
+Evidence path: `evidence/2026-12-26-vaultclawback/`; upstream pin: `0085a1ff885d6a446369cf73a4430f75af22be55`; workflows: `.github/workflows/ci.yml` (evidence) and `.github/workflows/tamper-abort.yml` (tamper-abort).
+Local verification: local commit `fef6e1360dfc5831e253951ac726c2d648208b68`; harness 50/50 passed, digest `3b389699a36f9bc53e66435e6ab96082dbfc18ff56a86fd37cf6862ccd99020d`; clean-clone harness JSON byte-identical to committed `logs/harness.json`; manifest 7 files pass `sha256sum -c`; one-byte tamper of `REPORT.md` gives `REPORT.md: FAILED` with exit 1 and the other 6 files OK; `scripts/verify-upstream-pin.sh` fresh-fetches the pinned upstream commit and greps the cited anchors (anchors only, no upstream build or execution).
+Hosted verification: PLACEHOLDER — repository, hosted commit, evidence CI run, and tamper-abort run to be filled in after push.
