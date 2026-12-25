@@ -1,0 +1,259 @@
+{
+  "cases": [
+    {
+      "case": "format_fields",
+      "detail": "actual=('ttVAULT_CLAWBACK', 70, 'delegatable', 'sfVaultID:required', 'sfHolder:required', 'sfAmount:optional+mpt') expected=('ttVAULT_CLAWBACK', 70, 'delegatable', 'sfVaultID:required', 'sfHolder:required', 'sfAmount:optional+mpt')",
+      "pass": true
+    },
+    {
+      "case": "gate_off_disabled",
+      "detail": "actual='disabled' expected='disabled'",
+      "pass": true
+    },
+    {
+      "case": "flags_non_universal_invalid",
+      "detail": "actual='temINVALID_FLAG' expected='temINVALID_FLAG'",
+      "pass": true
+    },
+    {
+      "case": "preflight_zero_vault_id",
+      "detail": "actual='temMALFORMED' expected='temMALFORMED'",
+      "pass": true
+    },
+    {
+      "case": "preflight_negative_amount",
+      "detail": "actual='temBAD_AMOUNT' expected='temBAD_AMOUNT'",
+      "pass": true
+    },
+    {
+      "case": "preflight_xrp_amount",
+      "detail": "actual='temMALFORMED' expected='temMALFORMED'",
+      "pass": true
+    },
+    {
+      "case": "preflight_xrp_zero_amount",
+      "detail": "actual='temMALFORMED' expected='temMALFORMED'",
+      "pass": true
+    },
+    {
+      "case": "preflight_order_vault_id_first",
+      "detail": "actual='temMALFORMED' expected='temMALFORMED'",
+      "pass": true
+    },
+    {
+      "case": "default_amount_owner_is_share_zero",
+      "detail": "actual=('share', 0) expected=('share', 0)",
+      "pass": true
+    },
+    {
+      "case": "preclaim_no_vault",
+      "detail": "actual='tecNO_ENTRY' expected='tecNO_ENTRY'",
+      "pass": true
+    },
+    {
+      "case": "preclaim_missing_share_issuance",
+      "detail": "actual='tefINTERNAL' expected='tefINTERNAL'",
+      "pass": true
+    },
+    {
+      "case": "preclaim_ambiguous_issuer_is_owner",
+      "detail": "actual='tecWRONG_ASSET' expected='tecWRONG_ASSET'",
+      "pass": true
+    },
+    {
+      "case": "preclaim_ambiguous_skipped_when_native",
+      "detail": "actual='tecNO_PERMISSION' expected='tecNO_PERMISSION'",
+      "pass": true
+    },
+    {
+      "case": "preclaim_share_non_owner",
+      "detail": "actual='tecNO_PERMISSION' expected='tecNO_PERMISSION'",
+      "pass": true
+    },
+    {
+      "case": "preclaim_share_no_shares_total",
+      "detail": "actual='tecNO_PERMISSION' expected='tecNO_PERMISSION'",
+      "pass": true
+    },
+    {
+      "case": "preclaim_share_assets_total_nonzero",
+      "detail": "actual='tecNO_PERMISSION' expected='tecNO_PERMISSION'",
+      "pass": true
+    },
+    {
+      "case": "preclaim_share_zero_amount_ok",
+      "detail": "actual='tesSUCCESS' expected='tesSUCCESS'",
+      "pass": true
+    },
+    {
+      "case": "preclaim_share_all_held_ok",
+      "detail": "actual='tesSUCCESS' expected='tesSUCCESS'",
+      "pass": true
+    },
+    {
+      "case": "preclaim_share_partial_rejected",
+      "detail": "actual='tecLIMIT_EXCEEDED' expected='tecLIMIT_EXCEEDED'",
+      "pass": true
+    },
+    {
+      "case": "preclaim_share_over_held_rejected",
+      "detail": "actual='tecLIMIT_EXCEEDED' expected='tecLIMIT_EXCEEDED'",
+      "pass": true
+    },
+    {
+      "case": "preclaim_asset_native_vault",
+      "detail": "actual='tecNO_PERMISSION' expected='tecNO_PERMISSION'",
+      "pass": true
+    },
+    {
+      "case": "preclaim_asset_non_issuer",
+      "detail": "actual='tecNO_PERMISSION' expected='tecNO_PERMISSION'",
+      "pass": true
+    },
+    {
+      "case": "preclaim_asset_issuer_is_holder",
+      "detail": "actual='tecNO_PERMISSION' expected='tecNO_PERMISSION'",
+      "pass": true
+    },
+    {
+      "case": "preclaim_asset_mpt_issuance_missing",
+      "detail": "actual='tecOBJECT_NOT_FOUND' expected='tecOBJECT_NOT_FOUND'",
+      "pass": true
+    },
+    {
+      "case": "preclaim_asset_mpt_no_clawback_flag",
+      "detail": "actual='tecNO_PERMISSION' expected='tecNO_PERMISSION'",
+      "pass": true
+    },
+    {
+      "case": "preclaim_asset_iou_issuer_missing",
+      "detail": "actual='tefINTERNAL' expected='tefINTERNAL'",
+      "pass": true
+    },
+    {
+      "case": "preclaim_asset_iou_no_allow_flag",
+      "detail": "actual='tecNO_PERMISSION' expected='tecNO_PERMISSION'",
+      "pass": true
+    },
+    {
+      "case": "preclaim_asset_iou_allow_plus_no_freeze",
+      "detail": "actual='tecNO_PERMISSION' expected='tecNO_PERMISSION'",
+      "pass": true
+    },
+    {
+      "case": "preclaim_asset_iou_ok",
+      "detail": "actual='tesSUCCESS' expected='tesSUCCESS'",
+      "pass": true
+    },
+    {
+      "case": "preclaim_wrong_asset",
+      "detail": "actual='tecWRONG_ASSET' expected='tecWRONG_ASSET'",
+      "pass": true
+    },
+    {
+      "case": "assets_zero_destroys_all_holder_shares",
+      "detail": "actual=('ok', 40, 10) expected=('ok', 40, 10)",
+      "pass": true
+    },
+    {
+      "case": "assets_nonzero_round_trip",
+      "detail": "actual=('ok', 40, 10) expected=('ok', 40, 10)",
+      "pass": true
+    },
+    {
+      "case": "assets_clamped_to_available",
+      "detail": "actual=('ok', 100, 25) expected=('ok', 100, 25)",
+      "pass": true
+    },
+    {
+      "case": "assets_overflow_path_dry",
+      "detail": "actual=('error', 'tecPATH_DRY') expected=('error', 'tecPATH_DRY')",
+      "pass": true
+    },
+    {
+      "case": "assets_asset_mismatch_internal",
+      "detail": "actual=('error', 'tecINTERNAL') expected=('error', 'tecINTERNAL')",
+      "pass": true
+    },
+    {
+      "case": "apply_no_vault_internal",
+      "detail": "actual=('tefINTERNAL', ()) expected=('tefINTERNAL', ())",
+      "pass": true
+    },
+    {
+      "case": "apply_missing_share_issuance_internal",
+      "detail": "actual=('tefINTERNAL', ()) expected=('tefINTERNAL', ())",
+      "pass": true
+    },
+    {
+      "case": "apply_owner_burn_zero_shares_precision_loss",
+      "detail": "actual=('tecPRECISION_LOSS', ()) expected=('tecPRECISION_LOSS', ())",
+      "pass": true
+    },
+    {
+      "case": "apply_assets_error_passthrough",
+      "detail": "actual=('tecPATH_DRY', ()) expected=('tecPATH_DRY', ())",
+      "pass": true
+    },
+    {
+      "case": "apply_share_send_failure_passthrough",
+      "detail": "actual=('tecPATH_DRY', ('vault_totals_reduced', 'vault_updated', 'shares_holder_to_vault')) expected=('tecPATH_DRY', ('vault_totals_reduced', 'vault_updated', 'shares_holder_to_vault'))",
+      "pass": true
+    },
+    {
+      "case": "apply_remove_has_obligations_ignored",
+      "detail": "actual=('tesSUCCESS', ('vault_totals_reduced', 'vault_updated', 'shares_holder_to_vault', 'assets_vault_to_issuer', 'associate_asset')) expected=('tesSUCCESS', ('vault_totals_reduced', 'vault_updated', 'shares_holder_to_vault', 'assets_vault_to_issuer', 'associate_asset'))",
+      "pass": true
+    },
+    {
+      "case": "apply_remove_holding_failure_passthrough",
+      "detail": "actual=('tecINTERNAL', ('vault_totals_reduced', 'vault_updated', 'shares_holder_to_vault')) expected=('tecINTERNAL', ('vault_totals_reduced', 'vault_updated', 'shares_holder_to_vault'))",
+      "pass": true
+    },
+    {
+      "case": "apply_holder_is_owner_skips_remove",
+      "detail": "actual=('tesSUCCESS', ('vault_totals_reduced', 'vault_updated', 'shares_holder_to_vault', 'assets_vault_to_issuer', 'associate_asset')) expected=('tesSUCCESS', ('vault_totals_reduced', 'vault_updated', 'shares_holder_to_vault', 'assets_vault_to_issuer', 'associate_asset'))",
+      "pass": true
+    },
+    {
+      "case": "apply_asset_send_failure_passthrough",
+      "detail": "actual=('tecPATH_DRY', ('vault_totals_reduced', 'vault_updated', 'shares_holder_to_vault', 'empty_share_holding_removed', 'assets_vault_to_issuer')) expected=('tecPATH_DRY', ('vault_totals_reduced', 'vault_updated', 'shares_holder_to_vault', 'empty_share_holding_removed', 'assets_vault_to_issuer'))",
+      "pass": true
+    },
+    {
+      "case": "apply_negative_vault_balance_internal",
+      "detail": "actual=('tefINTERNAL', ('vault_totals_reduced', 'vault_updated', 'shares_holder_to_vault', 'empty_share_holding_removed', 'assets_vault_to_issuer')) expected=('tefINTERNAL', ('vault_totals_reduced', 'vault_updated', 'shares_holder_to_vault', 'empty_share_holding_removed', 'assets_vault_to_issuer'))",
+      "pass": true
+    },
+    {
+      "case": "apply_owner_burn_success_no_asset_send",
+      "detail": "actual=('tesSUCCESS', ('vault_totals_reduced', 'vault_updated', 'shares_holder_to_vault', 'empty_share_holding_removed', 'associate_asset')) expected=('tesSUCCESS', ('vault_totals_reduced', 'vault_updated', 'shares_holder_to_vault', 'empty_share_holding_removed', 'associate_asset'))",
+      "pass": true
+    },
+    {
+      "case": "apply_effect_order_full_success",
+      "detail": "actual=('tesSUCCESS', ('vault_totals_reduced', 'vault_updated', 'shares_holder_to_vault', 'empty_share_holding_removed', 'assets_vault_to_issuer', 'associate_asset')) expected=('tesSUCCESS', ('vault_totals_reduced', 'vault_updated', 'shares_holder_to_vault', 'empty_share_holding_removed', 'assets_vault_to_issuer', 'associate_asset'))",
+      "pass": true
+    },
+    {
+      "case": "apply_never_deletes_vault_or_pays_holder",
+      "detail": "actual=[] expected=[]",
+      "pass": true
+    },
+    {
+      "case": "flow_preflight_before_preclaim",
+      "detail": "actual=('temMALFORMED', 'preflight') expected=('temMALFORMED', 'preflight')",
+      "pass": true
+    },
+    {
+      "case": "flow_preclaim_before_apply",
+      "detail": "actual=('tecNO_PERMISSION', 'preclaim') expected=('tecNO_PERMISSION', 'preclaim')",
+      "pass": true
+    }
+  ],
+  "digest": "3b389699a36f9bc53e66435e6ab96082dbfc18ff56a86fd37cf6862ccd99020d",
+  "overall_pass": true,
+  "passed": 50,
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "total": 50
+}
